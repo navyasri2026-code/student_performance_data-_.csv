@@ -1,0 +1,12 @@
+EDA SUMMARY
+Finally these are the main points I observed from my analysis:
+The dataset contains academic and personal infomation about students.
+I understood the structure of the dataset using head(),shape,description(),and info() functions.
+I checked for the missing values and duplicate records in the dataset.
+I used the describe() function to get a ststistical summary of the numerical data.
+I used the Histograms to uderstand the distribution of numerical variables.
+I used boxplots to identify possible outliers in the data.
+I used a correlation matrix to understand the relationships between different variables.
+I analysed the relationship between study-related factors and students academic performance.
+The isualizations helped me understand patterns in the data more easily than looking at the raw data.
+Overall, the EDA process helped me get a better understand of the important factors that may influence student performance.
